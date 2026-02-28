@@ -1,0 +1,29 @@
+{
+  "reports": [
+    {
+      "id": "report-2026-02-28-competitive-analysis",
+      "title": "2025年竞品销量分析报告",
+      "filename": "report-2026-02-28-competitive-analysis.json",
+      "created_at": "2026-02-28T15:13:09.102036",
+      "summary_preview": "2025年竞品销量分析报告，涵盖9个品牌、260个商品。通过链路（中价, 低价, 正价）和学段（初中, 小学, 高中）的9个维度交叉分析，展示各品牌的月销量趋势。数据覆盖2025-01-01 到 2025-12-31。...",
+      "stats": {
+        "total_conclusions": 9,
+        "high_importance": 5,
+        "total_products": 260,
+        "total_sales": 16625854
+      }
+    },
+    {
+      "id": "report-2026-02-28-daily-dashboard",
+      "title": "2025年竞品销量日报看板",
+      "filename": "report-2026-02-28-daily-dashboard.json",
+      "created_at": "2026-02-28T15:06:53.517164",
+      "summary_preview": "2025年竞品销量分析报告，涵盖9个品牌、323个商品。通过链路（低中正价）和学段（小初高）的9个维度交叉分析，展示各品牌的月销量趋势。...",
+      "stats": {
+        "total_conclusions": 9,
+        "high_importance": 2,
+        "source_files": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,1736 @@
+{
+  "meta": {
+    "title": "2025年竞品销量日报看板",
+    "generated_at": "2026-02-28T15:06:53.517164",
+    "version": "1.0"
+  },
+  "summary": {
+    "overall": "2025年竞品销量分析报告，涵盖9个品牌、323个商品。通过链路（低中正价）和学段（小初高）的9个维度交叉分析，展示各品牌的月销量趋势。",
+    "total_conclusions": 9,
+    "high_importance_count": 2,
+    "source_files": [
+      "24~25年所有竞品销量数据（自播+达播）.xlsx"
+    ]
+  },
+  "conclusions": [
+    {
+      "id": 1,
+      "title": "低价链路 × 小学学段 - 品牌月销量趋势",
+      "description": "展示低价链路小学学段各品牌在2025年的月销量变化趋势。",
+      "data_support": "数据来源：低价小学学段商品销售数据，共涵盖17个商品。",
+      "source_files": [
+        "24~25年所有竞品销量数据（自播+达播）.xlsx"
+      ],
+      "importance": "medium",
+      "chart_type": "line",
+      "chart_data": {
+        "x_labels": [
+          "2025-01",
+          "2025-02",
+          "2025-03",
+          "2025-04",
+          "2025-05",
+          "2025-06",
+          "2025-07",
+          "2025-08",
+          "2025-09",
+          "2025-10",
+          "2025-11",
+          "2025-12"
+        ],
+        "series": {
+          "希望学": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "高途": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "叫叫": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "豆神": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "猿辅导": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "IP": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "作业帮": [
+            205727,
+            81587,
+            33402,
+            90934,
+            193154,
+            252757,
+            144423,
+            263515,
+            156325,
+            190244,
+            118017,
+            114812
+          ]
+        }
+      },
+      "metadata": {
+        "link": "低价",
+        "segment": "小学",
+        "total_products": 17,
+        "total_brands": 7
+      }
+    },
+    {
+      "id": 2,
+      "title": "低价链路 × 初中学段 - 品牌月销量趋势",
+      "description": "展示低价链路初中学段各品牌在2025年的月销量变化趋势。",
+      "data_support": "数据来源：低价初中学段商品销售数据，共涵盖3个商品。",
+      "source_files": [
+        "24~25年所有竞品销量数据（自播+达播）.xlsx"
+      ],
+      "importance": "medium",
+      "chart_type": "line",
+      "chart_data": {
+        "x_labels": [
+          "2025-01",
+          "2025-02",
+          "2025-03",
+          "2025-04",
+          "2025-05",
+          "2025-06",
+          "2025-07",
+          "2025-08",
+          "2025-09",
+          "2025-10",
+          "2025-11",
+          "2025-12"
+        ],
+        "series": {
+          "高途": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "猿辅导": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "作业帮": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "metadata": {
+        "link": "低价",
+        "segment": "初中",
+        "total_products": 3,
+        "total_brands": 3
+      }
+    },
+    {
+      "id": 3,
+      "title": "低价链路 × 高中学段 - 品牌月销量趋势",
+      "description": "展示低价链路高中学段各品牌在2025年的月销量变化趋势。",
+      "data_support": "数据来源：低价高中学段商品销售数据，共涵盖3个商品。",
+      "source_files": [
+        "24~25年所有竞品销量数据（自播+达播）.xlsx"
+      ],
+      "importance": "medium",
+      "chart_type": "line",
+      "chart_data": {
+        "x_labels": [
+          "2025-01",
+          "2025-02",
+          "2025-03",
+          "2025-04",
+          "2025-05",
+          "2025-06",
+          "2025-07",
+          "2025-08",
+          "2025-09",
+          "2025-10",
+          "2025-11",
+          "2025-12"
+        ],
+        "series": {
+          "高途": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "猿辅导": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "作业帮": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "metadata": {
+        "link": "低价",
+        "segment": "高中",
+        "total_products": 3,
+        "total_brands": 3
+      }
+    },
+    {
+      "id": 4,
+      "title": "中价链路 × 小学学段 - 品牌月销量趋势",
+      "description": "展示中价链路小学学段各品牌在2025年的月销量变化趋势。",
+      "data_support": "数据来源：中价小学学段商品销售数据，共涵盖21个商品。",
+      "source_files": [
+        "24~25年所有竞品销量数据（自播+达播）.xlsx"
+      ],
+      "importance": "high",
+      "chart_type": "line",
+      "chart_data": {
+        "x_labels": [
+          "2025-01",
+          "2025-02",
+          "2025-03",
+          "2025-04",
+          "2025-05",
+          "2025-06",
+          "2025-07",
+          "2025-08",
+          "2025-09",
+          "2025-10",
+          "2025-11",
+          "2025-12"
+        ],
+        "series": {
+          "希望学": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "豌豆思维": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "高途": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "博商": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "叫叫": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "豆神": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "猿辅导": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "IP": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "作业帮": [
+            0,
+            134,
+            445,
+            10862,
+            41727,
+            130456,
+            63765,
+            48982,
+            60412,
+            60564,
+            27659,
+            45043
+          ]
+        }
+      },
+      "metadata": {
+        "link": "中价",
+        "segment": "小学",
+        "total_products": 21,
+        "total_brands": 9
+      }
+    },
+    {
+      "id": 5,
+      "title": "中价链路 × 初中学段 - 品牌月销量趋势",
+      "description": "展示中价链路初中学段各品牌在2025年的月销量变化趋势。",
+      "data_support": "数据来源：中价初中学段商品销售数据，共涵盖5个商品。",
+      "source_files": [
+        "24~25年所有竞品销量数据（自播+达播）.xlsx"
+      ],
+      "importance": "high",
+      "chart_type": "line",
+      "chart_data": {
+        "x_labels": [
+          "2025-01",
+          "2025-02",
+          "2025-03",
+          "2025-04",
+          "2025-05",
+          "2025-06",
+          "2025-07",
+          "2025-08",
+          "2025-09",
+          "2025-10",
+          "2025-11",
+          "2025-12"
+        ],
+        "series": {
+          "希望学": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "作业帮": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "高途": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "猿辅导": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "IP": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "metadata": {
+        "link": "中价",
+        "segment": "初中",
+        "total_products": 5,
+        "total_brands": 5
+      }
+    },
+    {
+      "id": 6,
+      "title": "中价链路 × 高中学段 - 品牌月销量趋势",
+      "description": "展示中价链路高中学段各品牌在2025年的月销量变化趋势。",
+      "data_support": "数据来源：中价高中学段商品销售数据，共涵盖4个商品。",
+      "source_files": [
+        "24~25年所有竞品销量数据（自播+达播）.xlsx"
+      ],
+      "importance": "medium",
+      "chart_type": "line",
+      "chart_data": {
+        "x_labels": [
+          "2025-01",
+          "2025-02",
+          "2025-03",
+          "2025-04",
+          "2025-05",
+          "2025-06",
+          "2025-07",
+          "2025-08",
+          "2025-09",
+          "2025-10",
+          "2025-11",
+          "2025-12"
+        ],
+        "series": {
+          "高途": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "猿辅导": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "IP": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "作业帮": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "metadata": {
+        "link": "中价",
+        "segment": "高中",
+        "total_products": 4,
+        "total_brands": 4
+      }
+    },
+    {
+      "id": 7,
+      "title": "正价链路 × 小学学段 - 品牌月销量趋势",
+      "description": "展示正价链路小学学段各品牌在2025年的月销量变化趋势。",
+      "data_support": "数据来源：正价小学学段商品销售数据，共涵盖6个商品。",
+      "source_files": [
+        "24~25年所有竞品销量数据（自播+达播）.xlsx"
+      ],
+      "importance": "medium",
+      "chart_type": "line",
+      "chart_data": {
+        "x_labels": [
+          "2025-01",
+          "2025-02",
+          "2025-03",
+          "2025-04",
+          "2025-05",
+          "2025-06",
+          "2025-07",
+          "2025-08",
+          "2025-09",
+          "2025-10",
+          "2025-11",
+          "2025-12"
+        ],
+        "series": {
+          "希望学": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "高途": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "叫叫": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "豆神": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "猿辅导": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "IP": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "metadata": {
+        "link": "正价",
+        "segment": "小学",
+        "total_products": 6,
+        "total_brands": 6
+      }
+    },
+    {
+      "id": 8,
+      "title": "正价链路 × 初中学段 - 品牌月销量趋势",
+      "description": "展示正价链路初中学段各品牌在2025年的月销量变化趋势。",
+      "data_support": "数据来源：正价初中学段商品销售数据，共涵盖3个商品。",
+      "source_files": [
+        "24~25年所有竞品销量数据（自播+达播）.xlsx"
+      ],
+      "importance": "medium",
+      "chart_type": "line",
+      "chart_data": {
+        "x_labels": [
+          "2025-01",
+          "2025-02",
+          "2025-03",
+          "2025-04",
+          "2025-05",
+          "2025-06",
+          "2025-07",
+          "2025-08",
+          "2025-09",
+          "2025-10",
+          "2025-11",
+          "2025-12"
+        ],
+        "series": {
+          "希望学": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "IP": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "高途": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "metadata": {
+        "link": "正价",
+        "segment": "初中",
+        "total_products": 3,
+        "total_brands": 3
+      }
+    },
+    {
+      "id": 9,
+      "title": "正价链路 × 高中学段 - 品牌月销量趋势",
+      "description": "展示正价链路高中学段各品牌在2025年的月销量变化趋势。",
+      "data_support": "数据来源：正价高中学段商品销售数据，共涵盖2个商品。",
+      "source_files": [
+        "24~25年所有竞品销量数据（自播+达播）.xlsx"
+      ],
+      "importance": "medium",
+      "chart_type": "line",
+      "chart_data": {
+        "x_labels": [
+          "2025-01",
+          "2025-02",
+          "2025-03",
+          "2025-04",
+          "2025-05",
+          "2025-06",
+          "2025-07",
+          "2025-08",
+          "2025-09",
+          "2025-10",
+          "2025-11",
+          "2025-12"
+        ],
+        "series": {
+          "IP": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "高途": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "metadata": {
+        "link": "正价",
+        "segment": "高中",
+        "total_products": 2,
+        "total_brands": 2
+      }
+    }
+  ],
+  "table_data": {
+    "columns": [
+      "brand",
+      "segment",
+      "link",
+      "subject",
+      "product",
+      "price",
+      "total_sales",
+      "avg_daily_sales",
+      "max_daily_sales"
+    ],
+    "column_labels": [
+      "品牌",
+      "学段",
+      "链路",
+      "学科",
+      "商品名称",
+      "价格",
+      "总销量",
+      "日均销量",
+      "日最高销量"
+    ],
+    "data": [
+      {
+        "brand": "希望学",
+        "segment": "低幼",
+        "link": "中价",
+        "subject": null,
+        "product": null,
+        "price": 0,
+        "total_sales": 0,
+        "avg_daily_sales": 0,
+        "max_daily_sales": 0
+      },
+      {
+        "brand": "猿辅导",
+        "segment": "低幼",
+        "link": "中价",
+        "subject": null,
+        "product": null,
+        "price": 0,
+        "total_sales": 0,
+        "avg_daily_sales": 0,
+        "max_daily_sales": 0
+      },
+      {
+        "brand": "IP",
+        "segment": "初中",
+        "link": "中价",
+        "subject": null,
+        "product": null,
+        "price": 0,
+        "total_sales": 0,
+        "avg_daily_sales": 0,
+        "max_daily_sales": 0
+      },
+      {
+        "brand": "作业帮",
+        "segment": "初中",
+        "link": "中价",
+        "subject": null,
+        "product": null,
+        "price": 0,
+        "total_sales": 0,
+        "avg_daily_sales": 0,
+        "max_daily_sales": 0
+      },
+      {
+        "brand": "希望学",
+        "segment": "初中",
+        "link": "中价",
+        "subject": null,
+        "product": null,
+        "price": 0,
+        "total_sales": 0,
+        "avg_daily_sales": 0,
+        "max_daily_sales": 0
+      },
+      {
+        "brand": "猿辅导",
+        "segment": "初中",
+        "link": "中价",
+        "subject": null,
+        "product": null,
+        "price": 0,
+        "total_sales": 0,
+        "avg_daily_sales": 0,
+        "max_daily_sales": 0
+      },
+      {
+        "brand": "高途",
+        "segment": "初中",
+        "link": "中价",
+        "subject": null,
+        "product": null,
+        "price": 0,
+        "total_sales": 0,
+        "avg_daily_sales": 0,
+        "max_daily_sales": 0
+      },
+      {
+        "brand": "IP",
+        "segment": "小学",
+        "link": "中价",
+        "subject": null,
+        "product": null,
+        "price": 0,
+        "total_sales": 0,
+        "avg_daily_sales": 0,
+        "max_daily_sales": 0
+      },
+      {
+        "brand": "作业帮",
+        "segment": "小学",
+        "link": "中价",
+        "subject": "数学",
+        "product": "作业帮小学数学全年思维大师学堂",
+        "price": 299.0,
+        "total_sales": 212293,
+        "avg_daily_sales": 581,
+        "max_daily_sales": 5000
+      },
+      {
+        "brand": "作业帮",
+        "segment": "小学",
+        "link": "中价",
+        "subject": "英语",
+        "product": "小学满分英语四合一",
+        "price": 199.0,
+        "total_sales": 140342,
+        "avg_daily_sales": 384,
+        "max_daily_sales": 4604
+      },
+      {
+        "brand": "作业帮",
+        "segment": "小学",
+        "link": "中价",
+        "subject": "语文",
+        "product": "作业帮大阅读",
+        "price": 299.0,
+        "total_sales": 89705,
+        "avg_daily_sales": 245,
+        "max_daily_sales": 3638
+      },
+      {
+        "brand": "作业帮",
+        "segment": "小学",
+        "link": "中价",
+        "subject": "语文",
+        "product": "30天名著读写营",
+        "price": 199.0,
+        "total_sales": 18407,
+        "avg_daily_sales": 50,
+        "max_daily_sales": 501
+      },
+      {
+        "brand": "作业帮",
+        "segment": "小学",
+        "link": "中价",
+        "subject": "英语",
+        "product": "帮帮英语",
+        "price": 299.0,
+        "total_sales": 7198,
+        "avg_daily_sales": 19,
+        "max_daily_sales": 3003
+      },
+      {
+        "brand": "作业帮",
+        "segment": "小学",
+        "link": "中价",
+        "subject": "数学",
+        "product": "满分数学三合一",
+        "price": 199.0,
+        "total_sales": 7038,
+        "avg_daily_sales": 19,
+        "max_daily_sales": 537
+      },
+      {
+        "brand": "作业帮",
+        "segment": "小学",
+        "link": "中价",
+        "subject": "语文",
+        "product": "满分语文四合一",
+        "price": 299.0,
+        "total_sales": 6476,
+        "avg_daily_sales": 17,
+        "max_daily_sales": 522
+      },
+      {
+        "brand": "作业帮",
+        "segment": "小学",
+        "link": "中价",
+        "subject": "英语",
+        "product": "英语自然拼读发声书",
+        "price": 99.0,
+        "total_sales": 4578,
+        "avg_daily_sales": 12,
+        "max_daily_sales": 324
+      },
+      {
+        "brand": "作业帮",
+        "segment": "小学",
+        "link": "中价",
+        "subject": "英语",
+        "product": "小学英语全年同步进阶规划",
+        "price": 299.0,
+        "total_sales": 2481,
+        "avg_daily_sales": 6,
+        "max_daily_sales": 371
+      },
+      {
+        "brand": "作业帮",
+        "segment": "小学",
+        "link": "中价",
+        "subject": "数学",
+        "product": "小学45天百分学堂",
+        "price": 0,
+        "total_sales": 1250,
+        "avg_daily_sales": 3,
+        "max_daily_sales": 149
+      },
+      {
+        "brand": "作业帮",
+        "segment": "小学",
+        "link": "中价",
+        "subject": "数学",
+        "product": "小学数感30天训练计划",
+        "price": 299.0,
+        "total_sales": 239,
+        "avg_daily_sales": 0,
+        "max_daily_sales": 43
+      },
+      {
+        "brand": "作业帮",
+        "segment": "小学",
+        "link": "中价",
+        "subject": "数学",
+        "product": "小学数学解题高手",
+        "price": 299.0,
+        "total_sales": 42,
+        "avg_daily_sales": 0,
+        "max_daily_sales": 10
+      },
+      {
+        "brand": "作业帮",
+        "segment": "小学",
+        "link": "中价",
+        "subject": "其它",
+        "product": "少年AI实践站",
+        "price": 299.0,
+        "total_sales": 0,
+        "avg_daily_sales": 0,
+        "max_daily_sales": 0
+      },
+      {
+        "brand": "博商",
+        "segment": "小学",
+        "link": "中价",
+        "subject": null,
+        "product": null,
+        "price": 0,
+        "total_sales": 0,
+        "avg_daily_sales": 0,
+        "max_daily_sales": 0
+      },
+      {
+        "brand": "叫叫",
+        "segment": "小学",
+        "link": "中价",
+        "subject": null,
+        "product": null,
+        "price": 0,
+        "total_sales": 0,
+        "avg_daily_sales": 0,
+        "max_daily_sales": 0
+      },
+      {
+        "brand": "希望学",
+        "segment": "小学",
+        "link": "中价",
+        "subject": null,
+        "product": null,
+        "price": 0,
+        "total_sales": 0,
+        "avg_daily_sales": 0,
+        "max_daily_sales": 0
+      },
+      {
+        "brand": "猿辅导",
+        "segment": "小学",
+        "link": "中价",
+        "subject": null,
+        "product": null,
+        "price": 0,
+        "total_sales": 0,
+        "avg_daily_sales": 0,
+        "max_daily_sales": 0
+      },
+      {
+        "brand": "豆神",
+        "segment": "小学",
+        "link": "中价",
+        "subject": null,
+        "product": null,
+        "price": 0,
+        "total_sales": 0,
+        "avg_daily_sales": 0,
+        "max_daily_sales": 0
+      },
+      {
+        "brand": "豌豆思维",
+        "segment": "小学",
+        "link": "中价",
+        "subject": null,
+        "product": null,
+        "price": 0,
+        "total_sales": 0,
+        "avg_daily_sales": 0,
+        "max_daily_sales": 0
+      },
+      {
+        "brand": "高途",
+        "segment": "小学",
+        "link": "中价",
+        "subject": null,
+        "product": null,
+        "price": 0,
+        "total_sales": 0,
+        "avg_daily_sales": 0,
+        "max_daily_sales": 0
+      },
+      {
+        "brand": "IP",
+        "segment": "高中",
+        "link": "中价",
+        "subject": null,
+        "product": null,
+        "price": 0,
+        "total_sales": 0,
+        "avg_daily_sales": 0,
+        "max_daily_sales": 0
+      },
+      {
+        "brand": "作业帮",
+        "segment": "高中",
+        "link": "中价",
+        "subject": null,
+        "product": null,
+        "price": 0,
+        "total_sales": 0,
+        "avg_daily_sales": 0,
+        "max_daily_sales": 0
+      },
+      {
+        "brand": "猿辅导",
+        "segment": "高中",
+        "link": "中价",
+        "subject": null,
+        "product": null,
+        "price": 0,
+        "total_sales": 0,
+        "avg_daily_sales": 0,
+        "max_daily_sales": 0
+      },
+      {
+        "brand": "高途",
+        "segment": "高中",
+        "link": "中价",
+        "subject": null,
+        "product": null,
+        "price": 0,
+        "total_sales": 0,
+        "avg_daily_sales": 0,
+        "max_daily_sales": 0
+      },
+      {
+        "brand": "猿辅导",
+        "segment": "低幼",
+        "link": "低价",
+        "subject": null,
+        "product": null,
+        "price": 0,
+        "total_sales": 0,
+        "avg_daily_sales": 0,
+        "max_daily_sales": 0
+      },
+      {
+        "brand": "作业帮",
+        "segment": "初中",
+        "link": "低价",
+        "subject": null,
+        "product": null,
+        "price": 0,
+        "total_sales": 0,
+        "avg_daily_sales": 0,
+        "max_daily_sales": 0
+      },
+      {
+        "brand": "猿辅导",
+        "segment": "初中",
+        "link": "低价",
+        "subject": null,
+        "product": null,
+        "price": 0,
+        "total_sales": 0,
+        "avg_daily_sales": 0,
+        "max_daily_sales": 0
+      },
+      {
+        "brand": "高途",
+        "segment": "初中",
+        "link": "低价",
+        "subject": null,
+        "product": null,
+        "price": 0,
+        "total_sales": 0,
+        "avg_daily_sales": 0,
+        "max_daily_sales": 0
+      },
+      {
+        "brand": "IP",
+        "segment": "小学",
+        "link": "低价",
+        "subject": null,
+        "product": null,
+        "price": 0,
+        "total_sales": 0,
+        "avg_daily_sales": 0,
+        "max_daily_sales": 0
+      },
+      {
+        "brand": "作业帮",
+        "segment": "小学",
+        "link": "低价",
+        "subject": "多科",
+        "product": "语数英重难点专项",
+        "price": 29.0,
+        "total_sales": 828857,
+        "avg_daily_sales": 2270,
+        "max_daily_sales": 11495
+      },
+      {
+        "brand": "作业帮",
+        "segment": "小学",
+        "link": "低价",
+        "subject": "多科",
+        "product": "小学大通关",
+        "price": 49.0,
+        "total_sales": 816898,
+        "avg_daily_sales": 2238,
+        "max_daily_sales": 16707
+      },
+      {
+        "brand": "作业帮",
+        "segment": "小学",
+        "link": "低价",
+        "subject": "英语",
+        "product": "自然拼读魔法书",
+        "price": 29.0,
+        "total_sales": 136023,
+        "avg_daily_sales": 372,
+        "max_daily_sales": 4497
+      },
+      {
+        "brand": "作业帮",
+        "segment": "小学",
+        "link": "低价",
+        "subject": "数学",
+        "product": "小张满分数学",
+        "price": 0,
+        "total_sales": 33717,
+        "avg_daily_sales": 92,
+        "max_daily_sales": 2349
+      },
+      {
+        "brand": "作业帮",
+        "segment": "小学",
+        "link": "低价",
+        "subject": "多科",
+        "product": "30天语数英全科暑假规划（开学3件事）",
+        "price": 29.9,
+        "total_sales": 12295,
+        "avg_daily_sales": 33,
+        "max_daily_sales": 618
+      },
+      {
+        "brand": "作业帮",
+        "segment": "小学",
+        "link": "低价",
+        "subject": "多科",
+        "product": "语数英小学新考纲",
+        "price": 49.0,
+        "total_sales": 11466,
+        "avg_daily_sales": 31,
+        "max_daily_sales": 530
+      },
+      {
+        "brand": "作业帮",
+        "segment": "小学",
+        "link": "低价",
+        "subject": "多科",
+        "product": "小学母题提分大师",
+        "price": 49.0,
+        "total_sales": 3070,
+        "avg_daily_sales": 8,
+        "max_daily_sales": 662
+      },
+      {
+        "brand": "作业帮",
+        "segment": "小学",
+        "link": "低价",
+        "subject": "数学",
+        "product": "毛不难满分思维",
+        "price": 49.0,
+        "total_sales": 1429,
+        "avg_daily_sales": 3,
+        "max_daily_sales": 147
+      },
+      {
+        "brand": "作业帮",
+        "segment": "小学",
+        "link": "低价",
+        "subject": "多科",
+        "product": "新教材领跑计划",
+        "price": 39.0,
+        "total_sales": 1142,
+        "avg_daily_sales": 3,
+        "max_daily_sales": 204
+      },
+      {
+        "brand": "作业帮",
+        "segment": "小学",
+        "link": "低价",
+        "subject": "多科",
+        "product": "语数英暑期预复习",
+        "price": 39.0,
+        "total_sales": 0,
+        "avg_daily_sales": 0,
+        "max_daily_sales": 0
+      },
+      {
+        "brand": "作业帮",
+        "segment": "小学",
+        "link": "低价",
+        "subject": "多科",
+        "product": "小学语数英清北状元秘籍 ",
+        "price": 49.0,
+        "total_sales": 0,
+        "avg_daily_sales": 0,
+        "max_daily_sales": 0
+      },
+      {
+        "brand": "叫叫",
+        "segment": "小学",
+        "link": "低价",
+        "subject": null,
+        "product": null,
+        "price": 0,
+        "total_sales": 0,
+        "avg_daily_sales": 0,
+        "max_daily_sales": 0
+      },
+      {
+        "brand": "希望学",
+        "segment": "小学",
+        "link": "低价",
+        "subject": null,
+        "product": null,
+        "price": 0,
+        "total_sales": 0,
+        "avg_daily_sales": 0,
+        "max_daily_sales": 0
+      },
+      {
+        "brand": "猿辅导",
+        "segment": "小学",
+        "link": "低价",
+        "subject": null,
+        "product": null,
+        "price": 0,
+        "total_sales": 0,
+        "avg_daily_sales": 0,
+        "max_daily_sales": 0
+      },
+      {
+        "brand": "豆神",
+        "segment": "小学",
+        "link": "低价",
+        "subject": null,
+        "product": null,
+        "price": 0,
+        "total_sales": 0,
+        "avg_daily_sales": 0,
+        "max_daily_sales": 0
+      },
+      {
+        "brand": "高途",
+        "segment": "小学",
+        "link": "低价",
+        "subject": null,
+        "product": null,
+        "price": 0,
+        "total_sales": 0,
+        "avg_daily_sales": 0,
+        "max_daily_sales": 0
+      },
+      {
+        "brand": "作业帮",
+        "segment": "高中",
+        "link": "低价",
+        "subject": null,
+        "product": null,
+        "price": 0,
+        "total_sales": 0,
+        "avg_daily_sales": 0,
+        "max_daily_sales": 0
+      },
+      {
+        "brand": "猿辅导",
+        "segment": "高中",
+        "link": "低价",
+        "subject": null,
+        "product": null,
+        "price": 0,
+        "total_sales": 0,
+        "avg_daily_sales": 0,
+        "max_daily_sales": 0
+      },
+      {
+        "brand": "高途",
+        "segment": "高中",
+        "link": "低价",
+        "subject": null,
+        "product": null,
+        "price": 0,
+        "total_sales": 0,
+        "avg_daily_sales": 0,
+        "max_daily_sales": 0
+      },
+      {
+        "brand": "希望学",
+        "segment": "低幼",
+        "link": "正价",
+        "subject": null,
+        "product": null,
+        "price": 0,
+        "total_sales": 0,
+        "avg_daily_sales": 0,
+        "max_daily_sales": 0
+      },
+      {
+        "brand": "猿辅导",
+        "segment": "低幼",
+        "link": "正价",
+        "subject": null,
+        "product": null,
+        "price": 0,
+        "total_sales": 0,
+        "avg_daily_sales": 0,
+        "max_daily_sales": 0
+      },
+      {
+        "brand": "IP",
+        "segment": "初中",
+        "link": "正价",
+        "subject": null,
+        "product": null,
+        "price": 0,
+        "total_sales": 0,
+        "avg_daily_sales": 0,
+        "max_daily_sales": 0
+      },
+      {
+        "brand": "希望学",
+        "segment": "初中",
+        "link": "正价",
+        "subject": null,
+        "product": null,
+        "price": 0,
+        "total_sales": 0,
+        "avg_daily_sales": 0,
+        "max_daily_sales": 0
+      },
+      {
+        "brand": "高途",
+        "segment": "初中",
+        "link": "正价",
+        "subject": null,
+        "product": null,
+        "price": 0,
+        "total_sales": 0,
+        "avg_daily_sales": 0,
+        "max_daily_sales": 0
+      },
+      {
+        "brand": "IP",
+        "segment": "小学",
+        "link": "正价",
+        "subject": null,
+        "product": null,
+        "price": 0,
+        "total_sales": 0,
+        "avg_daily_sales": 0,
+        "max_daily_sales": 0
+      },
+      {
+        "brand": "叫叫",
+        "segment": "小学",
+        "link": "正价",
+        "subject": null,
+        "product": null,
+        "price": 0,
+        "total_sales": 0,
+        "avg_daily_sales": 0,
+        "max_daily_sales": 0
+      },
+      {
+        "brand": "希望学",
+        "segment": "小学",
+        "link": "正价",
+        "subject": null,
+        "product": null,
+        "price": 0,
+        "total_sales": 0,
+        "avg_daily_sales": 0,
+        "max_daily_sales": 0
+      },
+      {
+        "brand": "猿辅导",
+        "segment": "小学",
+        "link": "正价",
+        "subject": null,
+        "product": null,
+        "price": 0,
+        "total_sales": 0,
+        "avg_daily_sales": 0,
+        "max_daily_sales": 0
+      },
+      {
+        "brand": "豆神",
+        "segment": "小学",
+        "link": "正价",
+        "subject": null,
+        "product": null,
+        "price": 0,
+        "total_sales": 0,
+        "avg_daily_sales": 0,
+        "max_daily_sales": 0
+      },
+      {
+        "brand": "高途",
+        "segment": "小学",
+        "link": "正价",
+        "subject": null,
+        "product": null,
+        "price": 0,
+        "total_sales": 0,
+        "avg_daily_sales": 0,
+        "max_daily_sales": 0
+      },
+      {
+        "brand": "IP",
+        "segment": "高中",
+        "link": "正价",
+        "subject": null,
+        "product": null,
+        "price": 0,
+        "total_sales": 0,
+        "avg_daily_sales": 0,
+        "max_daily_sales": 0
+      },
+      {
+        "brand": "高途",
+        "segment": "高中",
+        "link": "正价",
+        "subject": null,
+        "product": null,
+        "price": 0,
+        "total_sales": 0,
+        "avg_daily_sales": 0,
+        "max_daily_sales": 0
+      }
+    ]
+  },
+  "filters": {
+    "brands": [
+      "IP",
+      "作业帮",
+      "博商",
+      "叫叫",
+      "希望学",
+      "猿辅导",
+      "豆神",
+      "豌豆思维",
+      "高途"
+    ],
+    "segments": [
+      "低幼",
+      "初中",
+      "小学",
+      "高中"
+    ],
+    "links": [
+      "中价",
+      "低价",
+      "正价"
+    ],
+    "subjects": [
+      "其它",
+      "多科",
+      "数学",
+      "英语",
+      "语文"
+    ]
+  }
+}
